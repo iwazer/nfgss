@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>nfgss</AssemblyName>
+    <RootNamespace>Nfgss</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- WPF reads PerMonitorV2 from the manifest (authoritative here). WFO0003 is the
+         WinForms analyzer objecting that it would rather set DPI in code; not relevant
+         for a WPF-primary app, so silence it. -->
+    <NoWarn>$(NoWarn);WFO0003</NoWarn>
+    <Version>1.0.0</Version>
+    <Product>nfgss screensaver</Product>
+  </PropertyGroup>
+
+</Project>
